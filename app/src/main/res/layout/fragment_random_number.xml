@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="12dp"
+    tools:context=".ui.RandomNumberFragment">
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        style="@style/titleTextStyle"
+        android:text="@string/title_random"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/container_numbers"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:orientation="horizontal"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/title">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/first_number"
+            android:background="@drawable/border_bottom"
+            android:layout_width="40dp"
+            android:layout_margin="4dp"
+            style="@style/titleTextStyle"
+            android:gravity="center"
+            android:layout_height="match_parent"/>
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/second_number"
+            android:background="@drawable/border_bottom"
+            android:layout_width="40dp"
+            android:layout_margin="4dp"
+            style="@style/titleTextStyle"
+            android:gravity="center"
+            android:layout_height="match_parent"/>
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/third_number"
+            android:background="@drawable/border_bottom"
+            android:layout_width="40dp"
+            android:layout_margin="4dp"
+            style="@style/titleTextStyle"
+            android:gravity="center"
+            android:layout_height="match_parent"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/fourth_number"
+            android:background="@drawable/border_bottom"
+            android:layout_width="40dp"
+            android:layout_margin="4dp"
+            style="@style/titleTextStyle"
+            android:gravity="center"
+            android:layout_height="match_parent"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/fifth_number"
+            android:background="@drawable/border_bottom"
+            android:layout_width="40dp"
+            android:layout_margin="4dp"
+            style="@style/titleTextStyle"
+            android:gravity="center"
+            android:layout_height="match_parent"/>
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/sixth_number"
+            android:background="@drawable/border_bottom"
+            android:layout_width="40dp"
+            android:layout_margin="4dp"
+            style="@style/titleTextStyle"
+            android:gravity="center"
+            android:layout_height="match_parent"/>
+
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/generate_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="60dp"
+        android:layout_marginTop="20dp"
+        android:text="@string/generate"
+        app:layout_constraintTop_toBottomOf="@id/container_numbers"/>
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/result"
+        app:layout_constraintTop_toBottomOf="@id/generate_button"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="60dp"
+        style="@style/bodyTextStyle"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.migm.gonzalez_pa1.ui.AboutFragment"
+        android:label="@string/menu_about"
+        tools:layout="@layout/fragment_about" />
+
+    <fragment
+        android:id="@+id/nav_gallery"
+        android:name="com.migm.gonzalez_pa1.ui.TriangleFragment"
+        android:label="@string/menu_triangle"
+        tools:layout="@layout/fragment_triangle" />
+
+    <fragment
+        android:id="@+id/nav_slideshow"
+        android:name="com.migm.gonzalez_pa1.ui.RandomNumberFragment"
+        android:label="@string/menu_random"
+        tools:layout="@layout/fragment_random_number" />
+    <fragment
+        android:id="@+id/nav_binary"
+        android:name="com.migm.gonzalez_pa1.ui.BinaryToNumberFragment"
+        android:label="@string/menu_binary_to_b10"
+        tools:layout="@layout/fragment_binary_to_number"
+        />
+    <fragment
+        android:id="@+id/nav_b16_to_binary"
+        android:name="com.migm.gonzalez_pa1.ui.NumberToBinaryFragment"
+        android:label="@string/menu_b16_to_binary"
+        tools:layout="@layout/fragment_number_to_binary"
+        />
+</navigation>

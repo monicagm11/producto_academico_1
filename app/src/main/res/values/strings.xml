@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Gonzalez_pa1</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_about">Acerca</string>
+    <string name="menu_triangle">Área triángulo</string>
+    <string name="menu_random">Números Random</string>
+    <string name="menu_binary_to_b10">Binario a base 10</string>
+    <string name="menu_b16_to_binary">Base 16 a Binario</string>
+
+    <!-- About -->
+    <string name="academic_product">Producto Académico N° 1</string>
+    <string name="data_student">Datos estudiante</string>
+    <string name="student_name">Mónica González</string>
+    <string name="course_name">Desarrollo de aplicaciones móviles</string>
+    <string name="international_mobility">Movilidad internacional</string>
+    <string name="university_continental">Universidad Continental</string>
+    <string name="university_unad">Universidad Nacional Abierta y a Distancia UNAD</string>
+    <string name="title_triangle">Cálculo de área de un triángulo</string>
+    <string name="title_random">Generador de números random</string>
+    <string name="generate">Generar</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_number_binary">Número binario a base diez</string>
+    <string name="calculate">Calcular</string>
+    <string name="clean">Limpiar</string>
+    <string name="side_a">Lado a</string>
+    <string name="side_b">Lado b</string>
+    <string name="side_c">Lado c</string>
+    <string name="title_number_b16_to_binary">Número base 16 a binario</string>
+</resources>

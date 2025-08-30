@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_user"
+            android:title="@string/menu_about" />
+        <item
+            android:id="@+id/nav_gallery"
+            android:icon="@drawable/ic_triangle"
+            android:title="@string/menu_triangle" />
+        <item
+            android:id="@+id/nav_slideshow"
+            android:icon="@drawable/ic_random"
+            android:title="@string/menu_random" />
+        <item
+            android:id="@+id/nav_binary"
+            android:icon="@drawable/ic_binary"
+            android:title="@string/menu_binary_to_b10" />
+        <item
+            android:id="@+id/nav_b16_to_binary"
+            android:icon="@drawable/ic_calculate"
+            android:title="@string/menu_b16_to_binary" />
+    </group>
+</menu>
